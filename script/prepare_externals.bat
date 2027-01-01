@@ -47,7 +47,7 @@ if [%COMMON_BUILD_TYPE%] == [] set COMMON_BUILD_TYPE=Debug
 
 if [%COMMON_CXX_STANDARD%] == [] set COMMON_CXX_STANDARD=17
 
-if [%COMMON_QT_VER%] == [] set COMMON_QT_VER=5
+if [%COMMON_QT_VER%] == [] set COMMON_QT_VER=6
 
 set COMMS_SRC_DIR=%EXTERNALS_DIR%/comms
 set COMMS_BUILD_DIR=%BUILD_DIR%/externals/comms/build

@@ -7,7 +7,7 @@ option (OPT_USE_CCACHE "Use ccache if it's available" OFF)
 option (OPT_WITH_DEFAULT_SANITIZERS "Build with sanitizers" OFF)
 
 # Extra configuration variables
-# OPT_QT_MAJOR_VERSION - Major Qt version. Defaults to 5
+# OPT_QT_MAJOR_VERSION - Major Qt version. Defaults to 6
 # OPT_CCACHE_EXECUTABLE - Custom ccache executable
 
 # Extra standard CMake configuration
@@ -20,7 +20,7 @@ if ("${CMAKE_CXX_STANDARD}" STREQUAL "")
 endif ()
 
 if ("${OPT_QT_MAJOR_VERSION}" STREQUAL "")
-    set (OPT_QT_MAJOR_VERSION 5)
+    set (OPT_QT_MAJOR_VERSION 6)
 endif ()
 
 find_package(LibComms REQUIRED NO_MODULE)

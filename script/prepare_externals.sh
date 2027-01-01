@@ -76,7 +76,7 @@ if [ -z "${COMMON_CXX_STANDARD}" ]; then
 fi
 
 if [ -z "${COMMON_QT_VER}" ]; then
-    COMMON_QT_VER=5
+    COMMON_QT_VER=6
 fi
 
 COMMS_SRC_DIR=${EXTERNALS_DIR}/comms
